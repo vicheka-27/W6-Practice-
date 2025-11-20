@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+      html, body {
+      min-height: 100%;
+      }
+      body, div, form, input, select, p, label { 
+      padding: 0;
+      margin: 0;
+      outline: none;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 22px; /* Increased from 18px */
+      color: #eee;
+      }
+      body {
+      background: url("https://www.cadt.edu.kh/wp-content/uploads/2024/06/Our-10th-Anniversary-Celebration-scaled.webp") no-repeat center;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      }
+      h1, h2 {
+      text-transform: uppercase;
+      font-weight: 400;
+      }
+      h1 {
+        font-size: 36px; /* Increased size */
+        margin-bottom: 20px;
+      }
+      h2 {
+      margin: 0 0 0 8px;
+      font-size: 30px; /* Increased size */
+      }
+      .main-block {
+      display: flex;
+      width: 90%; /* Changed to percentage for responsiveness */
+      max-width: 1400px; /* Increased max-width */
+      height: 80vh; /* Changed to viewport height */
+      background: rgba(0, 0, 0, 0.7); /* Darker background */
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      }
+      .left-part, form {
+      padding: 50px; /* Increased padding */
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      }
+      .left-part {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.8); /* Slightly different background */
+      }
+      .fa-graduation-cap {
+      font-size: 100px; /* Increased from 72px */
+      margin-bottom: 20px;
+      }
+      form {
+      background: rgba(0, 0, 0, 0.85); /* Slightly different background */
+      }
+      .title {
+      display: flex;
+      align-items: center;
+      margin-bottom: 30px; /* Increased margin */
+      }
+      .info {
+      display: flex;
+      flex-direction: column;
+      }
+      input, select {
+      padding: 15px; /* Increased padding */
+      margin-bottom: 35px; /* Increased margin */
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid #eee; /* Thicker border */
+      font-size: 22px; /* Increased font size */
+      }
+      input::placeholder {
+      color: #eee;
+      }
+      option:focus {
+      border: none;
+      }
+      option {
+      background: black; 
+      border: none;
+      }
+      .checkbox input {
+      margin: 0 10px 0 0;
+      vertical-align: middle;
+      transform: scale(1.5); /* Larger checkbox */
+      }
+      .checkbox a {
+      color: #26a9e0;
+      }
+      .checkbox a:hover {
+      color: #85d6de;
+      }
+      .btn-item, button {
+      padding: 18px 35px; /* Increased padding */
+      margin-top: 25px; /* Increased margin */
+      border-radius: 8px; /* Slightly more rounded */
+      border: none;
+      background: #26a9e0; 
+      text-decoration: none;
+      font-size: 22px; /* Increased font size */
+      font-weight: 400;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      }
+      .btn-item {
+      display: inline-block;
+      margin: 25px 10px 0; /* Increased margin */
+      }
+      button {
+      width: 100%;
+      }
+      button:hover, .btn-item:hover {
+      background: #85d6de;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.091);
+      }
+      .radio-group {
+        margin-bottom: 35px; /* Increased margin */
+      }
+      .radio-group label {
+        margin-right: 20px; /* Increased margin */
+        font-size: 22px; /* Increased font size */
+      }
+      .radio-group input {
+        transform: scale(1.5); /* Larger radio buttons */
+        margin-right: 8px;
+      }
+
+      /* Extra small devices (phones, 600px and down) */
+      @media only screen and (max-width: 900px) {
+        .main-block {
+          flex-direction: column;
+          width: 95%;
+          height: auto;
+        }
+        .left-part, form {
+          padding: 40px;
+        }
+        h1 {
+          font-size: 30px;
+        }
+        h2 {
+          font-size: 26px;
+        }
+        body, div, form, input, select, p, label {
+          font-size: 20px;
+        }
+        .fa-graduation-cap {
+          font-size: 80px;
+        }
+      }
+
+      /* Small devices (portrait tablets and large phones, 600px and up) */
+      @media only screen and (min-width: 600px) and (max-width: 900px) {
+        .main-block {
+          width: 90%;
+        }
+        .left-part, form {
+          padding: 35px;
+        }
+        body, div, form, input, select, p, label {
+          font-size: 20px;
+        }
+      }
+
+      /* Medium devices (landscape tablets, 768px and up) */
+      @media only screen and (min-width: 768px) {
+        .main-block {
+          flex-direction: row;
+        }
+        .left-part, form {
+          flex: 1;
+          height: auto;
+        }
+        body, div, form, input, select, p, label {
+          font-size: 22px;
+        }
+      }
+
+      /* Large devices (laptops/desktops, 992px and up) */
+      @media only screen and (min-width: 992px) {
+        .main-block {
+          max-width: 1400px;
+        }
+        .left-part, form {
+          padding: 50px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-block">
+      <div class="left-part">
+        <i class="fas fa-graduation-cap"></i>
+        <h1>Register to our programs</h1>
+        <p>CADT is a leading public research and education institution in Cambodia, dedicated to accelerating a vibrant, inclusive, and sustainable digital society.</p>
+        <div class="btn-group">
+          <a class="btn-item" href="https://cadt.edu.kh/about/mission-vision/">Learn More</a>
+        </div>
+      </div>
+      <form action="/">
+        <div class="title">
+          <i class="fas fa-pencil-alt"></i> 
+          <h2>Register here</h2>
+        </div>
+        <div class="info">
+          <label for="fullname">Full Name</label>
+          <input id="fullname" type="text" name="name" placeholder="Full name" required>
+          
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="Email" required>
+          
+          <label for="phone">Phone Number</label>
+          <input id="phone" type="text" name="phone" placeholder="Phone number">
+          
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" placeholder="Password">
+          
+          <label for="age">Age</label>
+          <input id="age" type="number" name="age" placeholder="Age" min="16" max="100">
+          
+          <label for="birthdate">Birthdate</label>
+          <input id="birthdate" type="date" name="birthdate">
+          
+          <div class="radio-group">
+            <label>Gender</label><br>
+            <input id="male" type="radio" name="gender" value="male">
+            <label for="male">Male</label>
+            <input id="female" type="radio" name="gender" value="female">
+            <label for="female">Female</label>
+            <input id="other" type="radio" name="gender" value="other">
+            <label for="other">Other</label>
+          </div>
+          
+          <label for="Program">Course Type</label>
+          <select id="Program" name="course">
+            <option value="program-option" selected>Program Options*</option>
+            <option value="bachelor-in-digital-business">Bachelor in Digital Business</option>
+            <option value="bachelor-in-telecommunications-and-network">Bachelor in Telecommunications and Network</option>
+            <option value="bachelor-in-computer-science">Bachelor-in-Computer-Science</option>
+          </select>
+        </div>
+        <div class="checkbox">
+          <input id="newsletter" type="checkbox" name="newsletter">
+          <label for="newsletter">Subscribe to newsletter</label>
+        </div>
+        <div class="checkbox">
+          <input id="policy" type="checkbox" name="policy" required>
+          <label for="policy">I agree to the terms and conditions</label>
+        </div>
+        <button type="submit" href="/">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>
